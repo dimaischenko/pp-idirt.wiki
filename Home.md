@@ -2,7 +2,7 @@ Load data for interested experiment from specified file to object of type «mqex
 
 `cur.exp <- mqexp(file = "data/idirt/s_24_new.csv", "12")`
 
-Generate report for specified «mqexp» object. Template for report [exp-report.Rnw]( pp-idirt/sweave/pp-report.Rnw)
+Generate report for specified «mqexp» object. Template for report [exp-report.Rnw](https://github.com/dimaischenko/pp-idirt/blob/master/sweave/exp-report.Rnw)
 
 `generate_report(cur.exp, wdir = "rep/1a")`
 
